@@ -1,0 +1,15 @@
+function order(words){
+  
+  let a = words.split(" ");
+  let result = [];
+  
+  for (let i = 0; i < a.length; i++) {
+    
+    let word = a[i];
+    let wordIdx = word.split("").filter(c => +c > 0);
+    
+    result[(+wordIdx) + 1] = word;
+  }
+
+  return result.join(" ").trim();
+}
