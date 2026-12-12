@@ -1,0 +1,6 @@
+function uniqueInOrder(itr) {
+
+  let a = Array.isArray(itr) ? itr : itr.split("");
+  
+  return a.filter((c, i) => i === 0 ? true : c !== a[i - 1])
+}
