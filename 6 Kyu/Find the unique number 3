@@ -1,0 +1,6 @@
+function findUniq(arr) {
+
+  let a = arr.slice().sort();
+  
+  return a[0] !== a[1] ? a[0] : a[a.length - 1];
+}
